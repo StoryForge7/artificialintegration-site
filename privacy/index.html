@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy policy · Artificial Integration</title>
-<meta name="description" content="Privacy policy for Artificial Integration.">
+<meta name="description" content="How Artificial Integration's Workstation collects, uses and protects data, including Google user data.">
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://artificialintegration.io/privacy/">
 <meta property="og:type" content="website">
@@ -41,7 +41,68 @@
   <div class="wrap prose">
     <span class="eyebrow">Legal</span>
     <h1>Privacy policy</h1>
-    <p class="notice">This document is being finalised. For any question about how we handle your data, email <a href="mailto:hello@artificialintegration.io">hello@artificialintegration.io</a>.</p>
+    <p>Last updated: 15 November 2026</p>
+    <p>Workstation is an AI workspace for recruitment agencies, provided by Chambersole Limited (trading as Artificial Integration), 91 Tassell Hall, St Albans, AL3 7JE, United Kingdom, company no. 14797021. Contact: <a href="mailto:hello@artificialintegration.io">hello@artificialintegration.io</a>.</p>
+
+    <h2>Who is responsible for which data</h2>
+    <ul>
+      <li><strong>Your agency's records</strong> (candidates, clients, jobs, submissions, activity, bites and the rest of the Motherboard): your agency is the controller and we process them on its instructions.</li>
+      <li><strong>Your Workstation account and your connected Google or Microsoft account</strong>: we are the controller.</li>
+    </ul>
+
+    <h2>What we collect and why</h2>
+    <ul>
+      <li><strong>Account details</strong>: name, work email, role, password hash and two-factor settings, to sign you in and keep your account secure.</li>
+      <li><strong>Agency records</strong> you or your colleagues add, import or connect (including from a recruitment CRM), to run the Motherboard, call lists, matching and reports.</li>
+      <li><strong>Chats with the AI tools</strong>, and documents and images you attach, to produce the drafts you ask for. CVs you upload are read once and not kept as files.</li>
+      <li><strong>Usage and security logs</strong> (request times, error codes, a short hashed user tag; never message contents), to keep the service working and secure.</li>
+    </ul>
+
+    <h2 id="google">Google user data</h2>
+    <p>Workstation only uses Google data when you connect your own Google account, and only for the features below. You choose which: Gmail reading is requested only when you turn on Bites.</p>
+    <ul>
+      <li><strong>Sign-in (openid, email)</strong>: identifies which Google account you connected.</li>
+      <li><strong>Send email (gmail.send)</strong>: sends an email you have written or approved, from your own Gmail, when you press Send.</li>
+      <li><strong>Read email (gmail.readonly)</strong>: Bites reads the specs and CVs you sent and the replies to them, to log which clients showed interest in a candidate and what to do next. Read-only: it never sends, deletes, labels or changes your mail.</li>
+      <li><strong>Calendar (calendar.readonly, calendar.events)</strong>: shows your events in Workstation's calendar and books the interviews and meetings you ask it to.</li>
+      <li><strong>Drive (drive.file)</strong>: saves the CVs you download into a "Workstation CV Bank" folder in your Drive. Workstation can only see files it created.</li>
+    </ul>
+    <p><strong>What is stored</strong>: your Google account address and access tokens, encrypted. For Bites, only the bite record (date, client, contact name and email address, candidate, a one-line summary, status, next step and a link to the email) and the addresses you emailed and when. <strong>Email bodies are never stored</strong>: they are read, used for that check, then discarded.</p>
+    <p><strong>AI processing</strong>: to decide whether a reply is a bite, the text of that conversation is sent to Anthropic's Claude API, which processes it on our behalf and does not use it to train its models. Workstation does not use Google user data to develop, improve or train generalised AI or machine learning models.</p>
+    <p><strong>People</strong>: no one at Artificial Integration reads your Google data, except with your permission (for example to help with a support request), for security purposes such as investigating abuse, or where the law requires it.</p>
+    <p><strong>Sharing</strong>: Google user data is never sold, never used for advertising, and never shared except with the service providers named below to run these features, or where the law requires it.</p>
+    <p>Workstation's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <p><strong>Removing access</strong>: Disconnect in Settings &rarr; Connections (Workstation also revokes the token at Google), turn Bites off on the Bites page, or remove Workstation at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. Turning Bites off deletes its progress records; bites already logged stay in your agency's sheet until deleted.</p>
+
+    <h2>Microsoft user data</h2>
+    <p>The same rules apply when you connect Outlook: sending, calendar, a OneDrive app folder for CVs, and mail reading only if you turn on Bites.</p>
+
+    <h2>Service providers</h2>
+    <ul>
+      <li><strong>Cloudflare</strong>: hosting, database, email delivery and voice transcription.</li>
+      <li><strong>Anthropic</strong>: AI processing for the tools, the planner and Bites.</li>
+      <li><strong>Google and Microsoft</strong>: only for the account you connect.</li>
+      <li><strong>Lusha and your recruitment CRM</strong>: only if your agency connects them, with your agency's own keys.</li>
+    </ul>
+
+    <h2>How long we keep data</h2>
+    <ul>
+      <li>AI chats and images: 90 days.</li>
+      <li>Bites progress (addresses emailed, conversations checked): 180 days; run logs 90 days.</li>
+      <li>Record change history: 2 years.</li>
+      <li>Security audit logs: 1 year.</li>
+      <li>A removed person's private data: 30 days after removal.</li>
+      <li>Agency records: until the agency deletes them or closes its account (after a 14-day cooling-off period).</li>
+    </ul>
+
+    <h2>Your rights</h2>
+    <p>Under UK GDPR you can ask to see, correct, export or delete your data, or object to its use. Use Settings &rarr; Security &rarr; Delete my account, ask your agency's owner (they can download all agency data), or email <a href="mailto:hello@artificialintegration.io">hello@artificialintegration.io</a>. You can also complain to the Information Commissioner's Office (<a href="https://ico.org.uk">ico.org.uk</a>).</p>
+
+    <h2>Security</h2>
+    <p>Data is encrypted in transit, connection tokens and keys are encrypted at rest, sign-in supports two-factor authentication, and each agency's data is kept separate from every other agency's.</p>
+
+    <h2>Changes</h2>
+    <p>We will update this page and the date above when this policy changes, and tell account owners by email about significant changes.</p>
   </div>
 </section>
 </main>
