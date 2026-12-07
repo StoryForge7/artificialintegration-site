@@ -41,7 +41,7 @@
   <div class="wrap prose">
     <span class="eyebrow">Legal</span>
     <h1>Privacy policy</h1>
-    <p>Last updated: 15 November 2026</p>
+    <p>Last updated: 7 December 2026</p>
     <p>Workstation is an AI workspace for recruitment agencies, provided by Chambersole Limited (trading as Artificial Integration), 91 Tassell Hall, St Albans, AL3 7JE, United Kingdom, company no. 14797021. Contact: <a href="mailto:hello@artificialintegration.io">hello@artificialintegration.io</a>.</p>
 
     <h2>Who is responsible for which data</h2>
@@ -59,16 +59,23 @@
     </ul>
 
     <h2 id="google">Google user data</h2>
-    <p>Workstation only uses Google data when you connect your own Google account, and only for the features below. You choose which: Gmail reading is requested only when you turn on Bites.</p>
+    <p>Workstation only uses Google data when you connect your own Google account, and only for the features below. You choose which: Gmail reading is requested only when you turn on Bites, and the mail features below that rely on it work only after that.</p>
     <ul>
       <li><strong>Sign-in (openid, email)</strong>: identifies which Google account you connected.</li>
       <li><strong>Send email (gmail.send)</strong>: sends an email you have written or approved, from your own Gmail, when you press Send.</li>
-      <li><strong>Read email (gmail.readonly)</strong>: Bites reads the specs and CVs you sent and the replies to them, to log which clients showed interest in a candidate and what to do next. Read-only: it never sends, deletes, labels or changes your mail.</li>
-      <li><strong>Calendar (calendar.readonly, calendar.events)</strong>: shows your events in Workstation's calendar and books the interviews and meetings you ask it to.</li>
-      <li><strong>Drive (drive.file)</strong>: saves the CVs you download into a "Workstation CV Bank" folder in your Drive. Workstation can only see files it created.</li>
+      <li><strong>Read email (gmail.readonly)</strong>, read-only, used for:
+        <ul>
+          <li><strong>Bites</strong>: reads the specs and CVs you sent and the replies to them, to log which clients showed interest in a candidate and what to do next.</li>
+          <li><strong>Submissions</strong>: logs each CV or candidate spec you email to a client as a row in your Submissions sheet.</li>
+          <li><strong>Out-of-office replies</strong>: notes when someone you emailed is away and when they are back, so you know who to resend to.</li>
+          <li><strong>Asking about an email</strong>: when you ask a Workstation chat about an email, it searches your mailbox and reads the matching email to answer.</li>
+        </ul>
+        It never sends, deletes, labels or changes your mail.</li>
+      <li><strong>Calendar (calendar.events.owned)</strong>: shows the events on calendars you own in Workstation's calendar, and books the interviews and meetings you ask it to, with the guests you choose. It cannot see or change other people's calendars or your calendar settings.</li>
+      <li><strong>Drive (drive.file)</strong>: saves the CVs you download into a "Workstation CV Bank" folder in your Drive, keeps a Google Sheet or Doc you ask for in step with Workstation, and opens files you choose with Google's file picker. Workstation can only see files it created or that you picked.</li>
     </ul>
-    <p><strong>What is stored</strong>: your Google account address and access tokens, encrypted. For Bites, only the bite record (date, client, contact name and email address, candidate, a one-line summary, status, next step and a link to the email) and the addresses you emailed and when. <strong>Email bodies are never stored</strong>: they are read, used for that check, then discarded.</p>
-    <p><strong>AI processing</strong>: to decide whether a reply is a bite, the text of that conversation is sent to Anthropic's Claude API, which processes it on our behalf and does not use it to train its models. Workstation does not use Google user data to develop, improve or train generalised AI or machine learning models.</p>
+    <p><strong>What is stored</strong>: your Google account address and access tokens, encrypted. From your mail, only: the bite record (date, client, contact name and email address, candidate, a one-line summary, status, next step and a link to the email); the Submissions row for a CV or spec you sent (date, client, contact, candidate and how it was sent); for out-of-office replies, the person's name, company and address, the subject of your email, their return date and any other contacts they named; and the addresses you emailed and when. <strong>Email bodies are never stored</strong>: they are read, used for that check, then discarded. When you ask a chat about an email, its answer is kept in that chat like any other chat (see how long we keep data below).</p>
+    <p><strong>AI processing</strong>: to decide whether a reply is a bite, or to answer your question about an email, the text of that email or conversation is sent to Anthropic's Claude API, which processes it on our behalf and does not use it to train its models. Workstation does not use Google user data to develop, improve or train generalised AI or machine learning models.</p>
     <p><strong>People</strong>: no one at Artificial Integration reads your Google data, except with your permission (for example to help with a support request), for security purposes such as investigating abuse, or where the law requires it.</p>
     <p><strong>Sharing</strong>: Google user data is never sold, never used for advertising, and never shared except with the service providers named below to run these features, or where the law requires it.</p>
     <p>Workstation's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
